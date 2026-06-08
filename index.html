@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SecureWeb</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="text/javascript" src="index.js" defer></script>
+  </head>
+  <body>
+    <div id="welcome-overlay">
+      <div id="welcome-box">
+        <div class="popup-icon"></div>
+        <h2>환영합니다!</h2>
+        <p>SecureWeb에 오신 것을 환영합니다.<br />보안 기술을 함께 탐구해요.</p>
+        <button id="popup-close">확인</button>
+      </div>
+    </div>
+
+    <div id="search-result-overlay">
+      <div id="search-result-box">
+        <button id="result-close">✕</button>
+        <h2>🔍 검색 결과</h2>
+        <div id="result-content"></div>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <div class="container">
+        <button class="more" id="menuBtn" aria-label="메뉴 열기">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="logo">
+          <span class="logo-def">Secure </span
+          ><span class="logo-high">Web</span>
+        </div>
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="security.html">Security</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="guestBook.html">GuestBook</a></li>
+          <li><a href="team.html">Team</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="security.html">Security</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="team.html">Team</a>
+    </div>
+
+    <div class="main">
+      <div class="top"></div>
+      <div class="content">
+        <div class="left">
+          <div class="left-content">
+            <div
+              class="visit-time"
+              style="
+                margin-bottom: 20px;
+                padding-bottom: 12px;
+                border-bottom: 1px dashed #1e2a50;
+              "
+            >
+              <p
+                id="currentDate"
+                style="
+                  color: #03ff40;
+                  font-family: monospace;
+                  font-size: 15px;
+                  margin: 0;
+                  font-weight: bold;
+                  letter-spacing: 0.02em;
+                "
+              ></p>
+            </div>
+            <div class="title">
+              <h1>
+                <span class="title-def">디지털 세상을<br /></span>
+                <span class="title-high">안전하게 </span
+                ><span class="title-def">지키는</span><br />
+                <span class="title-def">보안 기술 탐구</span>
+              </h1>
+            </div>
+            <div class="ex">
+              <p>
+                웹 보안부터 네트워크 보안, 애플리케이션 보안까지.<br />
+                4차 산업혁명 시대의 핵심 보안 기술을 체계적으로<br />
+                탐구하고 정리한 팀 프로젝트 입니다.
+              </p>
+            </div>
+
+            <div class="search-section">
+              <div class="search-label">🔎 보안 키워드 검색</div>
+              <div class="search-bar">
+                <input
+                  id="searchInput"
+                  type="text"
+                  placeholder="예: DDoS, XSS, Firewall ..."
+                  autocomplete="off"
+                />
+                <button id="searchBtn">→</button>
+              </div>
+              <div id="search-hint"></div>
+              <div class="recent-searches" id="recentSearches"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="right-content">
+            <div class="slider-wrapper">
+              <div class="slide active">
+                <img src="img_1.png" alt="locker" />
+              </div>
+
+              <div class="slide">
+                <svg
+                  class="slide-svg"
+                  viewBox="0 0 260 260"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <radialGradient id="sg1" cx="50%" cy="40%" r="55%">
+                      <stop
+                        offset="0%"
+                        stop-color="#03ff40"
+                        stop-opacity=".18"
+                      />
+                      <stop
+                        offset="100%"
+                        stop-color="#03ff40"
+                        stop-opacity="0"
+                      />
+                    </radialGradient>
+                  </defs>
+                  <circle cx="130" cy="130" r="120" fill="url(#sg1)" />
+                  <path
+                    d="M130 30 L205 62 L205 130 C205 172 170 202 130 218 C90 202 55 172 55 130 L55 62 Z"
+                    fill="#0d1a10"
+                    stroke="#03ff40"
+                    stroke-width="3"
+                  />
+                  <polyline
+                    points="95,130 118,155 165,105"
+                    stroke="#03ff40"
+                    stroke-width="8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    fill="none"
+                  />
+                  <circle
+                    cx="130"
+                    cy="130"
+                    r="108"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".2"
+                    stroke-dasharray="6 4"
+                  />
+                  <text
+                    x="130"
+                    y="248"
+                    text-anchor="middle"
+                    fill="#03ff40"
+                    font-size="13"
+                    font-family="monospace"
+                    opacity=".7"
+                  >
+                    PROTECTED
+                  </text>
+                </svg>
+              </div>
+
+              <div class="slide">
+                <svg
+                  class="slide-svg"
+                  viewBox="0 0 260 260"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <radialGradient id="ng1" cx="50%" cy="50%" r="50%">
+                      <stop
+                        offset="0%"
+                        stop-color="#03ff40"
+                        stop-opacity=".12"
+                      />
+                      <stop
+                        offset="100%"
+                        stop-color="#03ff40"
+                        stop-opacity="0"
+                      />
+                    </radialGradient>
+                  </defs>
+                  <circle cx="130" cy="130" r="120" fill="url(#ng1)" />
+                  <circle
+                    cx="130"
+                    cy="130"
+                    r="80"
+                    stroke="#03ff40"
+                    stroke-width="2.5"
+                    fill="#060f0a"
+                  />
+                  <ellipse
+                    cx="130"
+                    cy="130"
+                    rx="40"
+                    ry="80"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".5"
+                    fill="none"
+                  />
+                  <ellipse
+                    cx="130"
+                    cy="130"
+                    rx="70"
+                    ry="80"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".3"
+                    fill="none"
+                  />
+                  <line
+                    x1="50"
+                    y1="130"
+                    x2="210"
+                    y2="130"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".5"
+                  />
+                  <ellipse
+                    cx="130"
+                    cy="100"
+                    rx="67"
+                    ry="18"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".35"
+                    fill="none"
+                  />
+                  <ellipse
+                    cx="130"
+                    cy="160"
+                    rx="67"
+                    ry="18"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".35"
+                    fill="none"
+                  />
+                  <circle cx="130" cy="50" r="5" fill="#03ff40" />
+                  <circle cx="130" cy="210" r="5" fill="#03ff40" />
+                  <circle cx="50" cy="130" r="5" fill="#03ff40" />
+                  <circle cx="210" cy="130" r="5" fill="#03ff40" />
+                  <circle cx="90" cy="80" r="4" fill="#03ff40" opacity=".7" />
+                  <circle cx="170" cy="80" r="4" fill="#03ff40" opacity=".7" />
+                  <line
+                    x1="130"
+                    y1="50"
+                    x2="90"
+                    y2="80"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".4"
+                  />
+                  <line
+                    x1="130"
+                    y1="50"
+                    x2="170"
+                    y2="80"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".4"
+                  />
+                  <line
+                    x1="50"
+                    y1="130"
+                    x2="90"
+                    y2="80"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".4"
+                  />
+                  <line
+                    x1="210"
+                    y1="130"
+                    x2="170"
+                    y2="80"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".4"
+                  />
+                  <text
+                    x="130"
+                    y="248"
+                    text-anchor="middle"
+                    fill="#03ff40"
+                    font-size="13"
+                    font-family="monospace"
+                    opacity=".7"
+                  >
+                    NETWORK
+                  </text>
+                </svg>
+              </div>
+
+              <div class="slide">
+                <svg
+                  class="slide-svg"
+                  viewBox="0 0 260 260"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <radialGradient id="eg1" cx="50%" cy="50%" r="50%">
+                      <stop
+                        offset="0%"
+                        stop-color="#03ff40"
+                        stop-opacity=".15"
+                      />
+                      <stop
+                        offset="100%"
+                        stop-color="#03ff40"
+                        stop-opacity="0"
+                      />
+                    </radialGradient>
+                  </defs>
+                  <circle cx="130" cy="130" r="120" fill="url(#eg1)" />
+                  <path
+                    d="M30 130 Q130 50 230 130 Q130 210 30 130 Z"
+                    stroke="#03ff40"
+                    stroke-width="3"
+                    fill="#060f0a"
+                  />
+                  <circle
+                    cx="130"
+                    cy="130"
+                    r="35"
+                    stroke="#03ff40"
+                    stroke-width="2.5"
+                    fill="#0a1a0d"
+                  />
+                  <circle
+                    cx="130"
+                    cy="130"
+                    r="16"
+                    fill="#03ff40"
+                    opacity=".85"
+                  />
+                  <circle cx="122" cy="122" r="5" fill="white" opacity=".4" />
+                  <line
+                    x1="30"
+                    y1="130"
+                    x2="230"
+                    y2="130"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".25"
+                  />
+                  <circle
+                    cx="130"
+                    cy="130"
+                    r="108"
+                    stroke="#03ff40"
+                    stroke-width="1"
+                    stroke-opacity=".2"
+                    stroke-dasharray="4 6"
+                  />
+                  <path
+                    d="M60 175 Q80 162 100 175 Q120 188 140 175 Q160 162 180 175 Q200 188 200 175"
+                    stroke="#03ff40"
+                    stroke-width="1.5"
+                    fill="none"
+                    opacity=".5"
+                  />
+                  <text
+                    x="130"
+                    y="248"
+                    text-anchor="middle"
+                    fill="#03ff40"
+                    font-size="13"
+                    font-family="monospace"
+                    opacity=".7"
+                  >
+                    MONITORING
+                  </text>
+                </svg>
+              </div>
+
+              <div class="slider-dots" id="sliderDots"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom">
+        <hr />
+        <div class="bottom-content">
+          <div class="bottom-left">
+            <div class="bottom-title">
+              <h2>Secure <span class="bottom-high">Web</span></h2>
+            </div>
+            <div class="bottom-ex">
+              <p>
+                보안과 웹 개발의 교차점에서 미래 기술을<br />탐구하는 팀
+                프로젝트입니다.
+              </p>
+            </div>
+            <br />
+            <div class="bottom-secure">2026 중부대학교 정보보호학과</div>
+          </div>
+          <div class="bottom-topics">
+            <div class="bottom-web">
+              <h3>웹 보안</h3>
+              <br />
+              <ul>
+                <li>DDos 공격</li>
+                <li>API Injection</li>
+                <li>XSS</li>
+              </ul>
+            </div>
+            <div class="bottom-app">
+              <h3>애플리케이션 보안</h3>
+              <br />
+              <ul>
+                <li>Broken Access Control</li>
+                <li>Insecure Design</li>
+                <li>Vulnerable and Outdated Components</li>
+              </ul>
+            </div>
+            <div class="bottom-network">
+              <h3>네트워크 보안</h3>
+              <br />
+              <ul>
+                <li>IP Header & ACL</li>
+                <li>Secure Connection</li>
+                <li>Firewall</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
